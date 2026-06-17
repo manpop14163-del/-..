@@ -1,0 +1,374 @@
+<!DOCTYPE html><html lang="th"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<meta content="yes" name="apple-mobile-web-app-capable">
+<meta content="default" name="apple-mobile-web-app-status-bar-style">
+<meta content="telephone=no" name="format-detection">
+<meta content="#f8f9fb" name="theme-color">
+<title>คลังสินค้า - TechFix Manager</title>
+<link href="manifest.json" rel="manifest">
+<link href="https://lh3.googleusercontent.com/aida/AP1WRLtYcBuvj-VYDxuvdI8xcqBOYeWV2dK8A7MTMvWWoCtDeLmmNuQocBl7c8trEvSM7kCIOTBPb5L1B-Z1qDk5SHYShBu2AmGOU3hwcU6vv6cWk1_WrewfUP71bWeCHyszy_Cp0R348y6JN69tuDavk8ed4MvDgYgdP1nVGD1LnXPKmFXU929NAqNfGG2sm58hwtTnklFmORpYmsTMH18QrWWCHVA08jhIfPNfoNKDgwM636uPiwPaBVs84SA" rel="icon">
+<link href="https://lh3.googleusercontent.com/aida/AP1WRLsm2cpE6q4w6B30v3vbTbDj58te9JvDpO51onxlCdWZyG7U9K51tWwdvK7MDnDozzLBFdphbpwbL75ad5S3IxkxRa1bKufsVhV9o4OZ_MexFnvF8GL3B5mHWVKsrPOx0VNOGxX-pllWyJMM9Ddho23ak39bMPMIK7Q9GVbOnsBhkFIsfpMJb4i3B_aYW-7-lpKCRU7rLbTee76WgvkPU2GyXnudSbaS9dXojKBjujHmPKGqBaVt3efKd_gP" rel="apple-touch-icon">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e1e2e4",
+                    "surface-bright": "#f8f9fb",
+                    "on-primary-fixed-variant": "#0040a2",
+                    "tertiary-container": "#7d5200",
+                    "tertiary": "#5e3c00",
+                    "on-secondary-container": "#475a7e",
+                    "error-container": "#ffdad6",
+                    "secondary": "#4c5e83",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#dae2ff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary-container": "#ffca81",
+                    "on-primary-container": "#c4d2ff",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2e3132",
+                    "outline": "#737685",
+                    "tertiary-fixed-dim": "#ffb950",
+                    "secondary-container": "#bfd2fd",
+                    "outline-variant": "#c3c6d6",
+                    "surface-tint": "#0c56d0",
+                    "on-background": "#191c1e",
+                    "background": "#f8f9fb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001848",
+                    "surface-dim": "#d9dadc",
+                    "secondary-fixed": "#d7e2ff",
+                    "on-secondary-fixed-variant": "#34476a",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#f8f9fb",
+                    "secondary-fixed-dim": "#b4c7f1",
+                    "surface-container": "#edeef0",
+                    "inverse-on-surface": "#f0f1f3",
+                    "on-secondary-fixed": "#041b3c",
+                    "on-tertiary-fixed-variant": "#624000",
+                    "surface-container-high": "#e7e8ea",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#b2c5ff",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "on-tertiary-fixed": "#291800",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0052cc",
+                    "primary": "#003d9b",
+                    "on-surface-variant": "#434654",
+                    "surface-container-highest": "#e1e2e4",
+                    "tertiary-fixed": "#ffddb3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "touch-target": "48px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "margin-desktop": "40px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Be Vietnam Pro"],
+                    "headline-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { min-height: 100dvh; }
+        .active-tab { position: relative; }
+        .active-tab::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 24px;
+            height: 3px;
+            background-color: currentColor;
+            border-radius: 99px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full bg-background/80 backdrop-blur-md border-b border-outline-variant z-40 transition-colors duration-200">
+<div class="flex items-center justify-between px-margin-mobile h-touch-target">
+<div class="flex items-center gap-4">
+<button aria-label="Menu" class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-full transition-colors">menu</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">คลังสินค้า</h1>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="ค้นหา" class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-full transition-colors">search</button>
+<button aria-label="แจ้งเตือน" class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-full transition-colors">notifications</button>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-margin-mobile pt-md">
+<!-- Search Bar -->
+<div class="relative mb-lg">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full h-touch-target pl-12 pr-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary outline-none font-body-md text-body-md transition-all" placeholder="ค้นหาอะไหล่ หรือ รุ่นโทรศัพท์..." type="text">
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-sm overflow-x-auto hide-scrollbar pb-md -mx-margin-mobile px-margin-mobile">
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-lg py-2 rounded-full whitespace-nowrap shadow-sm transition-all active:scale-95">ทั้งหมด</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg px-lg py-2 rounded-full whitespace-nowrap transition-all active:scale-95 hover:bg-outline-variant/30">หน้าจอ</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg px-lg py-2 rounded-full whitespace-nowrap transition-all active:scale-95 hover:bg-outline-variant/30">แบตเตอรี่</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg px-lg py-2 rounded-full whitespace-nowrap transition-all active:scale-95 hover:bg-outline-variant/30">กล้อง</button>
+<button class="bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg px-lg py-2 rounded-full whitespace-nowrap transition-all active:scale-95 hover:bg-outline-variant/30">เมนบอร์ด</button>
+</div>
+<!-- Inventory List -->
+<div class="space-y-md mt-sm">
+<!-- Item Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="หน้าจอ iPhone 13 Pro Max" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeE-agD4bRPsWuSgZvWBU4nrVzCpphnR4VKyGpeXJK8uJCBnUEwik4nJqsObPHy-E7Rd04fsRa7QQURIOGUyQazMgjUifxl7swAkpC-L1m_yQdaMWWMtMjBVl2feN3vjIdIHIoOSEkzoOLpQtHuSdyn9-nNJRVGZ3GO0lD1Zn049eRKsCmwQx7wsqtgX40qljFrP7sOI8ASy97GyvZpEyvwl_TB93faYRq_-2DUPRPRmBkbcdoIS3oxdGBnOTOAGeE6vI7122q6QRj">
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">iPhone 13 Pro Max Screen - Original</h3>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+                            จำนวน: 5 ชิ้น
+                        </div>
+</div>
+</div>
+<span class="bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm px-sm py-1 rounded-full flex items-center gap-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+                    สินค้าเหลือน้อย
+                </span>
+</div>
+<div class="grid grid-cols-2 gap-md py-sm border-y border-outline-variant/50 mb-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline mb-xs">ต้นทุน</p>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿4,200</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-outline mb-xs">ราคาขาย</p>
+<p class="font-headline-md text-headline-md text-primary font-bold">฿7,500</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-md">
+<button class="flex-1 border border-primary text-primary h-touch-target rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">edit</span>
+                    แก้ไข
+                </button>
+<div class="flex items-center bg-surface-container rounded-lg h-touch-target px-xs">
+<button aria-label="ลดจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform decrement-btn">
+<span class="material-symbols-outlined">remove_circle</span>
+</button>
+<span class="px-md font-headline-md text-headline-md min-w-[40px] text-center count-display">5</span>
+<button aria-label="เพิ่มจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform increment-btn">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="แบตเตอรี่ iPhone 12" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATPl3yrlohjvIcJNkZpYcQPL0V2tfTJ2pWBeX5F5QvAPv3_xb_xQfIw_I7W0QGYM2qeTUuft1djCEqYqdK8UdqcKRSHOGGiDb55EIFOnKo2FhjzYxB_QYME-qEqRxN16F3IhGbjW_e1yRH1eAFKbNgEvVxo9lxn0Cwz4J8c7DPQnrdUXPYc3huq1gGSmy8_qukSWZFznKP4nWsJEXxwXKCTqBfXvoDkJMXP12ceNznIgPJdVUsNMpcjry8NTm0934Eoj66S5nefnyW">
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">iPhone 12 Battery (2815mAh)</h3>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+                            จำนวน: 24 ชิ้น
+                        </div>
+</div>
+</div>
+<span class="bg-green-100 text-green-800 font-label-sm text-label-sm px-sm py-1 rounded-full flex items-center gap-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span>
+                    มีสินค้า
+                </span>
+</div>
+<div class="grid grid-cols-2 gap-md py-sm border-y border-outline-variant/50 mb-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline mb-xs">ต้นทุน</p>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿450</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-outline mb-xs">ราคาขาย</p>
+<p class="font-headline-md text-headline-md text-primary font-bold">฿1,200</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-md">
+<button class="flex-1 border border-primary text-primary h-touch-target rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">edit</span>
+                    แก้ไข
+                </button>
+<div class="flex items-center bg-surface-container rounded-lg h-touch-target px-xs">
+<button aria-label="ลดจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform decrement-btn">
+<span class="material-symbols-outlined">remove_circle</span>
+</button>
+<span class="px-md font-headline-md text-headline-md min-w-[40px] text-center count-display">24</span>
+<button aria-label="เพิ่มจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform increment-btn">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md shadow-sm">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex gap-md">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="กล้อง Samsung S22 Ultra" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7JfGdvH72CyTmDkji9VmsUJ9_0KvpdxL1jDNHR7hnrmNlDNuysf35E-WC06oGU7QV92w3v2mPoB0ENpWd6rm6AumU2_Yr8ezjP5CBLHQzOW1BzVPqkaqYwo1RZzoEU1VYyCFluXv-UVyo1yxcNy47aNTML105e0reTt5mSx5j30eoiWsuTv70VewXm2CGkoUqm11vEYblod3ikWT-CpXZInyu83GixOD5f3f94_9FQQIzGNNj98ICG6phxcnj0G4BjcTxgFpZJrRx">
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs">Samsung S22 Ultra Rear Camera</h3>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+                            จำนวน: 2 ชิ้น
+                        </div>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-sm py-1 rounded-full flex items-center gap-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                    สินค้าเหลือน้อยมาก
+                </span>
+</div>
+<div class="grid grid-cols-2 gap-md py-sm border-y border-outline-variant/50 mb-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline mb-xs">ต้นทุน</p>
+<p class="font-headline-md text-headline-md text-on-surface font-bold">฿1,800</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-outline mb-xs">ราคาขาย</p>
+<p class="font-headline-md text-headline-md text-primary font-bold">฿3,500</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-md">
+<button class="flex-1 border border-primary text-primary h-touch-target rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-sm active:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">edit</span>
+                    แก้ไข
+                </button>
+<div class="flex items-center bg-surface-container rounded-lg h-touch-target px-xs">
+<button aria-label="ลดจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform decrement-btn">
+<span class="material-symbols-outlined">remove_circle</span>
+</button>
+<span class="px-md font-headline-md text-headline-md min-w-[40px] text-center count-display">2</span>
+<button aria-label="เพิ่มจำนวน" class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform increment-btn">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button aria-label="เพิ่มอะไหล่" class="fixed bottom-[80px] right-margin-mobile w-14 h-14 bg-primary-container text-on-primary-container rounded-2xl shadow-lg flex items-center justify-center transition-transform active:scale-90 z-40 hover:brightness-110">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface/95 backdrop-blur-sm border-t border-outline-variant shadow-md h-[64px] pb-safe flex justify-around items-center px-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 px-4 py-1 rounded-full transition-all duration-150" href="repairs.html">
+<span class="material-symbols-outlined">build</span>
+<span class="font-label-sm text-label-sm">งานซ่อม</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full transition-all duration-150 active-tab" href="inventory.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">inventory_2</span>
+<span class="font-label-sm text-label-sm">คลังสินค้า</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 px-4 py-1 rounded-full transition-all duration-150" href="orders.html">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-label-sm text-label-sm">รายการสั่งซื้อ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-secondary-container/20 px-4 py-1 rounded-full transition-all duration-150" href="settings.html">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm">ตั้งค่า</span>
+</a>
+</nav>
+<script>
+    // Stock adjust functionality
+    document.querySelectorAll('.increment-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            let countEl = this.parentElement.querySelector('.count-display');
+            let count = parseInt(countEl.innerText);
+            countEl.innerText = count + 1;
+            
+            // Update stock label in the parent card header if needed
+            const inventoryLabel = this.closest('.bg-surface-container-lowest').querySelector('.text-on-surface-variant.font-label-sm');
+            if(inventoryLabel) {
+                inventoryLabel.innerHTML = `<span class="material-symbols-outlined text-[16px]">inventory</span> จำนวน: ${count + 1} ชิ้น`;
+            }
+        });
+    });
+
+    document.querySelectorAll('.decrement-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            let countEl = this.parentElement.querySelector('.count-display');
+            let count = parseInt(countEl.innerText);
+            if (count > 0) {
+                countEl.innerText = count - 1;
+                const inventoryLabel = this.closest('.bg-surface-container-lowest').querySelector('.text-on-surface-variant.font-label-sm');
+                if(inventoryLabel) {
+                    inventoryLabel.innerHTML = `<span class="material-symbols-outlined text-[16px]">inventory</span> จำนวน: ${count - 1} ชิ้น`;
+                }
+            }
+        });
+    });
+
+    // Filter chips active state simulation
+    const chips = document.querySelectorAll('.rounded-full.whitespace-nowrap');
+    chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+            chips.forEach(c => {
+                c.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+                c.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+            });
+            chip.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+            chip.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        });
+    });
+
+    // Simple routing simulation
+    document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', (e) => {
+            if(link.getAttribute('href') === '#') e.preventDefault();
+        });
+    });
+</script>
+</body></html>

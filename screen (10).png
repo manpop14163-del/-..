@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="th"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>TechFix Manager - ศูนย์ซ่อมมือถือรัตภูมิ By ฟู่เฮงโมบาย</title>
+<!-- PWA & Mobile Meta Tags -->
+<link href="manifest.json" rel="manifest">
+<meta content="yes" name="mobile-web-app-capable">
+<meta content="yes" name="apple-mobile-web-app-capable">
+<meta content="default" name="apple-mobile-web-app-status-bar-style">
+<meta content="TechFix" name="apple-mobile-web-app-title">
+<meta content="#f8f9fb" name="theme-color">
+<!-- Icons -->
+<link href="https://lh3.googleusercontent.com/aida/AP1WRLtYcBuvj-VYDxuvdI8xcqBOYeWV2dK8A7MTMvWWoCtDeLmmNuQocBl7c8trEvSM7kCIOTBPb5L1B-Z1qDk5SHYShBu2AmGOU3hwcU6vv6cWk1_WrewfUP71bWeCHyszy_Cp0R348y6JN69tuDavk8ed4MvDgYgdP1nVGD1LnXPKmFXU929NAqNfGG2sm58hwtTnklFmORpYmsTMH18QrWWCHVA08jhIfPNfoNKDgwM636uPiwPaBVs84SA" rel="icon">
+<link href="https://lh3.googleusercontent.com/aida/AP1WRLsm2cpE6q4w6B30v3vbTbDj58te9JvDpO51onxlCdWZyG7U9K51tWwdvK7MDnDozzLBFdphbpwbL75ad5S3IxkxRa1bKufsVhV9o4OZ_MexFnvF8GL3B5mHWVKsrPOx0VNOGxX-pllWyJMM9Ddho23ak39bMPMIK7Q9GVbOnsBhkFIsfpMJb4i3B_aYW-7-lpKCRU7rLbTee76WgvkPU2GyXnudSbaS9dXojKBjujHmPKGqBaVt3efKd_gP" rel="apple-touch-icon">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e1e2e4",
+                    "surface-bright": "#f8f9fb",
+                    "on-primary-fixed-variant": "#0040a2",
+                    "tertiary-container": "#7d5200",
+                    "tertiary": "#5e3c00",
+                    "on-secondary-container": "#475a7e",
+                    "error-container": "#ffdad6",
+                    "secondary": "#4c5e83",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#dae2ff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary-container": "#ffca81",
+                    "on-primary-container": "#c4d2ff",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2e3132",
+                    "outline": "#737685",
+                    "tertiary-fixed-dim": "#ffb950",
+                    "secondary-container": "#bfd2fd",
+                    "outline-variant": "#c3c6d6",
+                    "surface-tint": "#0c56d0",
+                    "on-background": "#191c1e",
+                    "background": "#f8f9fb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001848",
+                    "surface-dim": "#d9dadc",
+                    "secondary-fixed": "#d7e2ff",
+                    "on-secondary-fixed-variant": "#34476a",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#f8f9fb",
+                    "secondary-fixed-dim": "#b4c7f1",
+                    "surface-container": "#edeef0",
+                    "inverse-on-surface": "#f0f1f3",
+                    "on-secondary-fixed": "#041b3c",
+                    "on-tertiary-fixed-variant": "#624000",
+                    "surface-container-high": "#e7e8ea",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#b2c5ff",
+                    "primary-fixed-dim": "#b2c5ff",
+                    "on-tertiary-fixed": "#291800",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0052cc",
+                    "primary": "#003d9b",
+                    "on-surface-variant": "#434654",
+                    "surface-container-highest": "#e1e2e4",
+                    "tertiary-fixed": "#ffddb3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "touch-target": "48px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "margin-desktop": "40px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Be Vietnam Pro"],
+                    "headline-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f8f9fb; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48; }
+        .filled-icon { font-variation-settings: 'FILL' 1; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border: 1px solid #DFE1E6; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .pt-safe { padding-top: env(safe-area-inset-top); }
+    </style>
+</head>
+<body class="bg-background text-on-surface mb-20 md:mb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface flex items-center justify-between px-margin-mobile h-touch-target pt-safe">
+<div class="flex items-center gap-base">
+<button class="material-symbols-outlined text-primary cursor-pointer hover:bg-surface-variant transition-colors p-2 rounded-full" onclick="toggleMenu()">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">ศูนย์ซ่อมมือถือรัตภูมิ</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-surface-variant p-2 rounded-full transition-colors" onclick="location.href='#notifications'">notifications</button>
+<button class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container overflow-hidden" onclick="location.href='#profile'">
+<img alt="Admin" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt_2EVbtQvx1GNX2e59vr8K5Aquqqym0AwsDeOp2fmJU5BpjL1LmD6wcWLjC2k92dR2TQKyoPQfLDTu5Knqyi8fCl7gkfgxB3LHBtVjIZwDDKsBJsfU96tFo89zlXTtMHpgWEoP5DQniPATjKtHIFcHu5DYxbssVflBeJRO_FutNhcmwgpjI-zLdUYBrDIs0EKNafvlY05WwyBS1qo1V0_Y3h09Nfr5jblz-AXB4i2wvZb5LRnln84ujEYbxdeQkHhl5z1hca4w0OO">
+</button>
+</div>
+</header>
+<main class="pt-24 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto pb-24">
+<!-- Welcome Section -->
+<section class="mb-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:text-headline-lg font-bold text-on-surface">สวัสดี, ช่างเฮง 👋</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">สรุปข้อมูลร้าน ฟู่เฮงโมบาย ประจำวันนี้</p>
+</section>
+<!-- Bento Grid: Income Statistics -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md mb-xl">
+<!-- Daily Income -->
+<div class="glass-card p-lg rounded-xl flex flex-col justify-between min-h-[160px] active:scale-95 transition-transform duration-150 cursor-pointer shadow-sm" onclick="location.href='#daily-stats'">
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface-variant">รายได้วันนี้</span>
+<span class="material-symbols-outlined text-primary bg-primary-container p-2 rounded-lg" data-icon="payments">payments</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary">฿4,250</div>
+<div class="flex items-center gap-xs text-green-600 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="trending_up">trending_up</span>
+<span>+12% จากเมื่อวาน</span>
+</div>
+</div>
+</div>
+<!-- Monthly Summary -->
+<div class="glass-card p-lg rounded-xl flex flex-col justify-between min-h-[160px] active:scale-95 transition-transform duration-150 cursor-pointer shadow-sm" onclick="location.href='#monthly-stats'">
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface-variant">รายได้เดือนนี้</span>
+<span class="material-symbols-outlined text-tertiary-container bg-tertiary-fixed p-2 rounded-lg" data-icon="calendar_month">calendar_month</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-tertiary-container">฿128,400</div>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>กำไรสุทธิ: ฿45,200</span>
+</div>
+</div>
+</div>
+<!-- Total Costs -->
+<div class="glass-card p-lg rounded-xl flex flex-col justify-between min-h-[160px] active:scale-95 transition-transform duration-150 cursor-pointer shadow-sm" onclick="location.href='#inventory-costs'">
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface-variant">ต้นทุนอะไหล่</span>
+<span class="material-symbols-outlined text-error bg-error-container p-2 rounded-lg" data-icon="shopping_cart">shopping_cart</span>
+</div>
+<div>
+<div class="font-headline-lg text-headline-lg text-error">฿15,320</div>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>อะไหล่เหลือน้อย: 8 รายการ</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Access Actions -->
+<section class="mb-xl">
+<h3 class="font-headline-md text-headline-md mb-md text-on-surface">เมนูจัดการด่วน</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+<button class="bg-primary text-on-primary h-touch-target rounded-xl flex items-center justify-center gap-base font-label-lg text-label-lg shadow-lg active:scale-95 transition-all" onclick="location.href='#new-repair'">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                    เปิดงานซ่อมใหม่
+                </button>
+<button class="bg-surface-container-high text-on-surface h-touch-target rounded-xl flex items-center justify-center gap-base font-label-lg text-label-lg border border-outline-variant hover:bg-surface-variant active:scale-95 transition-all" onclick="location.href='#all-repairs'">
+<span class="material-symbols-outlined" data-icon="list_alt">list_alt</span>
+                    รายการซ่อมทั้งหมด
+                </button>
+<button class="bg-surface-container-high text-on-surface h-touch-target rounded-xl flex items-center justify-center gap-base font-label-lg text-label-lg border border-outline-variant hover:bg-surface-variant active:scale-95 transition-all" onclick="location.href='#inventory'">
+<span class="material-symbols-outlined" data-icon="inventory">inventory</span>
+                    เช็คสต็อกอะไหล่
+                </button>
+</div>
+</section>
+<!-- Current Repairs Grid -->
+<section class="mb-xl">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">งานซ่อมที่กำลังดำเนินการ</h3>
+<a class="text-primary font-label-lg text-label-lg" href="#all-repairs">ดูทั้งหมด</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Repair Card 1 -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant flex gap-md relative shadow-sm hover:border-primary transition-colors cursor-pointer group" onclick="location.href='#repair-1'">
+<div class="w-20 h-20 bg-surface-container rounded-lg flex items-center justify-center overflow-hidden">
+<img alt="Repair 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6-WrSPTMPtdGrxMJsMaklqyLFsB77feSbFIardrX5FBmNA6r2JqruSi9wLsiQxb8nH0rh_aKqZn7WVyrFjgsjMTpE1CDq-4i51L4Odwg4BrxNYroRkM5BYoaa1RPI3bDWexTRO-5HY5MR9cJXLO9GUtf8428zeXLPA7-q85l2TW_4DmVdQ0MyMMgM5nZGIXgS2_MtOXxH7BQndQ_0dSCEN6RfRrgF5QbnIVp9cNKutvqK6CJA1iiDVbNj7AyNRc4y3XQJNM4MjzfY">
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-body-lg font-bold">คุณกมลวรรณ</h4>
+<span class="bg-yellow-100 text-yellow-800 text-[10px] px-2 py-0.5 rounded-full font-bold">กำลังซ่อม</span>
+</div>
+<p class="font-body-md text-label-sm text-on-surface-variant">iPhone 13 Pro Max - เปลี่ยนหน้าจอ</p>
+</div>
+<div class="flex items-center justify-between mt-sm">
+<span class="text-primary font-bold">฿3,500</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full material-symbols-outlined text-[20px] active:scale-90" data-icon="call" onclick="event.stopPropagation(); window.location.href='tel:0800000000'">call</button>
+</div>
+</div>
+</div>
+<!-- Repair Card 2 -->
+<div class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant flex gap-md relative shadow-sm hover:border-primary transition-colors cursor-pointer group" onclick="location.href='#repair-2'">
+<div class="w-20 h-20 bg-surface-container rounded-lg flex items-center justify-center overflow-hidden">
+<img alt="Repair 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaAs8N85h3uCgdif_DnkGkh8frtPKfPI29j4VIsRrwoFoxWyAzNYX-yJrMBM15IRSzSHZCKtTjGwmwHz8LGcNBmA-VYJYjXbayc2h_GsqXmA9CQv3QIen1iuFzCv1DnPIZ16YblR3LocIWDvaJEf9djaWX8go-Z_3K20byJPRRL4nCz_FrNFp_hHx8wXBD8gV1v7m06yHTY0ZQ_g3_fPKTxIZG4a6Bg2pGbFiaoKAbTMMQfz9IWTPALeB5OJkUmNbc_1jY027dKGhr">
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-headline-md text-body-lg font-bold">คุณสมชาย</h4>
+<span class="bg-blue-100 text-blue-800 text-[10px] px-2 py-0.5 rounded-full font-bold">รออะไหล่</span>
+</div>
+<p class="font-body-md text-label-sm text-on-surface-variant">Samsung S22 Ultra - ชาร์จไม่เข้า</p>
+</div>
+<div class="flex items-center justify-between mt-sm">
+<span class="text-primary font-bold">฿1,200</span>
+<button class="bg-secondary-container text-on-secondary-container p-2 rounded-full material-symbols-outlined text-[20px] active:scale-90" data-icon="call" onclick="event.stopPropagation(); window.location.href='tel:0800000001'">call</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pattern Visualizer Tool -->
+<section class="mb-xl bg-surface-container-low p-lg rounded-2xl border-2 border-dashed border-outline-variant">
+<div class="flex flex-col items-center">
+<h3 class="font-headline-md text-headline-md mb-sm text-center">บันทึกรหัสวาดหน้าจอ</h3>
+<p class="text-label-sm text-on-surface-variant mb-lg text-center">ใช้เพื่อปลดล็อคเครื่องขณะซ่อม</p>
+<div class="grid grid-cols-3 gap-6 p-4" id="pattern-grid">
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+<div class="w-16 h-16 rounded-full border-4 border-outline-variant bg-surface hover:border-primary transition-colors cursor-pointer pattern-dot"></div>
+</div>
+<button class="mt-lg text-primary font-bold font-label-lg" onclick="resetPattern()">ล้างค่า</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 h-[80px] bg-surface flex justify-around items-center border-t border-outline-variant pb-safe shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined filled-icon" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm text-label-sm">หน้าหลัก</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2" href="#repairs">
+<span class="material-symbols-outlined" data-icon="build">build</span>
+<span class="font-label-sm text-label-sm">งานซ่อม</span>
+</a>
+<div class="relative -top-6">
+<button class="bg-primary text-on-primary w-14 h-14 rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform" onclick="location.href='#new-repair'">
+<span class="material-symbols-outlined text-[32px]" data-icon="add">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2" href="#inventory">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-sm text-label-sm">สต็อก</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2" href="#stats">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-sm text-label-sm">สถิติ</span>
+</a>
+</nav>
+<script>
+        // Pattern interaction logic
+        const circles = document.querySelectorAll('.pattern-dot');
+        circles.forEach(circle => {
+            circle.addEventListener('click', () => {
+                circle.classList.toggle('bg-primary');
+                circle.classList.toggle('border-primary');
+                circle.classList.toggle('scale-110');
+            });
+        });
+
+        function resetPattern() {
+            circles.forEach(circle => {
+                circle.classList.remove('bg-primary', 'border-primary', 'scale-110');
+            });
+        }
+
+        // Drawer simulation
+        function toggleMenu() {
+            alert('เปิดเมนูตั้งค่าร้าน ฟู่เฮงโมบาย');
+        }
+
+        // PWA Service Worker Registration (Standard practice for "production-ready")
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                // navigator.serviceWorker.register('/sw.js'); 
+                console.log('PWA Service Worker ready to be registered');
+            });
+        }
+    </script>
+</body></html>
